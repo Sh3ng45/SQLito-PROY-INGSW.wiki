@@ -1,17 +1,17 @@
 ### Alphas
 
-## -Requerimientos:
+# -Requerimientos:
 
-## -Interesados:
+# -Interesados:
 
-## -Modo de trabajo:
+# -Modo de trabajo:
 
-## -Trabajo:
+# -Trabajo:
 
-## -Equipo:
+# -Equipo:
 
-## -Software:
+# -Software:
 
-## -Oportunidades:
+# -Oportunidades:
 
 

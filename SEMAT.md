@@ -1,6 +1,6 @@
 ### Alphas
 
-Requerimientos:
+**Requerimientos:**
 En el caso de los requerimientos consideramos que se encuentra en un estado coherente, tenemos claro el origen de los requerimientos del interesado, entendemos los problemas que debemos de solucionar, acordamos las prioridades y los pasos a seguir.
 
 **Interesados:**

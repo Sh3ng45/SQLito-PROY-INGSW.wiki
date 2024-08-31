@@ -1,4 +1,4 @@
-# WIKI GRUPO 03
+# WIKI SQLito
 
 Los Elementos Trabajados son los Siguientes:
 

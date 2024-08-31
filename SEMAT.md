@@ -20,3 +20,11 @@ Presentamos el proyecto con las funcionalidades demostrables, a excepción de un
 
 **Oportunidades:**
 Valor establecido, principalmente por que entendemos el impacto de solucionar la historia de usuario que nos faltó completar para el interesado.
+
+
+Los 2 Alphas más significativos para el equipo son:
+
+* Software, dado que este es el resultado final de todo el trabajo realizado.
+* Equipo, esto se debe a que somos los arquitectos del software y mientras estemos trabajando responsable y ordenadamente este se desarrollará con una menor cantidad de problemas posibles.
+
+Para alcanzar el siguiente estado en "Software", tendremos que implementar todas las HU's, también mejorar el login de la página y testear el Software. En el caso de "Equipo", para alcanzar el siguiente estado es necesario seguir desarrollando los hitos, porque actualmente no hay un objetivo claro en la continuación del desarrollo del Software.

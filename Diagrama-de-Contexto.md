@@ -1,1 +1,1 @@
-![Diagrama de Contexto](https://github.com/sebastianguerra/GRP-03-2024-PROYINF/assets/53586605/3240fa5e-da07-4d19-9fff-c117daec65dc)
+![image](https://github.com/user-attachments/assets/9e89edd3-baab-4cd2-9093-c1d2596f2f53)

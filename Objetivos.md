@@ -1,4 +1,4 @@
-Los Objetivos de este proyecto son:
+Los Objetivos generales de este proyecto son:
 
 + Objetivo 1: Crear un software de visualización de imágenes médicas, que contenga las herramientas necesarias para este fin.
 
@@ -6,7 +6,7 @@ Los Objetivos de este proyecto son:
 
 + Objetivo 3: Entregar una solución a la necesidad de contar con un medio para evaluar imágenes de pacientes cardíacos. 
 
-Los Nuevos Objetivos para este semestre son:
+Los Nuevos Objetivos para la actualización del proyecto para este semestre son:
 
 + Objetivo 4: Agregar valor y nuevas funcionalidades al producto creado el semestre anterior.
 

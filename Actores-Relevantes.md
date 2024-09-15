@@ -7,4 +7,4 @@ Los "Actores Relevantes" para este proyecto creemos que son:
 Creemos que estas 2 entidades son los principales "Actores Relevantes" del proyecto, ya que nuestro cliente es Julio Sotelo, quién con la ayuda de este Software dará apoyo a la detección de anomalías en los enfermos cardiacos el "Grupo Objetivo" que se verá beneficiado.
 
 
--En base a los cambios este semestre, consideramos que no se agregan ni eliminamos actores que interactúan con el sistema.
+-En base a los cambios este semestre, consideramos que el nuevo requerimiento a realizar no involucra nuevos actores relevantes a considerar.

@@ -13,4 +13,4 @@ Los Elementos Trabajados son los Siguientes:
 * [SEMAT](SEMAT)
 * [Riesgos](Riesgos)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
-*[Estimación 4 HU's restantes](Planing poker)
+* [Planing poker](Estimación 4 HU's restantes)

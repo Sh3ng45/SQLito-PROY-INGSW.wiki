@@ -1,9 +1,9 @@
-Los Criterios a seguir durante el proyecto son:
+Los Criterios de éxito a cumplir para la actualización del proyecto son:
 
-* Objetivos bien definidos.
-* Planificación grupal para el desarrollo de los Hitos.
+* Entregar un producto que cumpla con los objetivos definidos.
+* Implementación exitosa de las funcionalidades propuestas.
 * Tiempo de plazos de entrega cumplidos.
-* Participación de todos los integrantes del grupo en el desarrollo del Software y proyecto.
-* Satisfacción de los avances y desarrollo final por parte del cliente.
+* División equitativa de tareas entre los desarrolladores del proyecto para maximizar la productividad.
+* Satisfacción de los avances, actualización y desarrollo final del proyecto por parte del cliente.
 
-Los "Criterios de Éxito" serán los mismos que las entregas de los Hitos, ya que cumplen el mismo objetivo de entregar un avance y obtener el feedback necesario para mejorar el desarrollo del Software pedido. Por otro lado El desarrollo del Software e implementación del mismo de manera exitosa será la principal evidencia de éxito en el proyecto.
+El desarrollo de un Software funcional e implementación del mismo de manera exitosa será la principal evidencia de éxito en el proyecto.

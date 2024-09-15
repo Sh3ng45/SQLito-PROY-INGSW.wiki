@@ -7,3 +7,13 @@ Los Objetivos de este proyecto son:
 + Objetivo 3: Entregar una solución a la necesidad de contar con un medio para evaluar imágenes de pacientes cardíacos. 
 
 + Objetivo 4: Agregar valor y nuevas funcionalidades al producto creado el semestre anterior.
+
+Los Nuevos Objetivos para este semestre son:
+
++ Objetivo 5: Cumplir con los objetivos anteriores, ya que son generales y funcionan como base para cualquier requerimiento del proyecto.
+
++ Objetivo 6: Implementar una barra de navegación clara e intuitiva, para la búsqueda solicitada por el cliente.
+
++ Objetivo 7: Presentar información de las imágenes DICOM, de manera clara y accesible.
+
++ Objetivo 8: Que la barra de navegación cuente con un sistema de filtros.

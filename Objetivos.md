@@ -16,4 +16,4 @@ Los Nuevos Objetivos para la actualización del proyecto para este semestre son:
 
 + Objetivo 7: Presentar información de las imágenes DICOM, de manera clara y accesible.
 
-+ Objetivo 8: Que la barra de navegación cuente con un sistema de filtros.
++ Objetivo 8: Implementación de un sistema de filtros en la barra de navegación.

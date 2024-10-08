@@ -1,6 +1,7 @@
 Los endpoints seleccionados para los casos de prueba fueron:
 
 http://localhost:3000/upload, el cual corresponde al endpoint de carga de archivos DICOM.
+
 http://localhost:3000/login, encargado del inicio de sesión de usuarios.
 
 CARGA DE ARCHIVOS DICOM

@@ -29,5 +29,3 @@ Estos concerns impactan directamente en atributos de calidad como **usabilidad**
    - **Trade-offs y Riesgos**: Incluir paneles adicionales podría afectar el rendimiento, especialmente si la cantidad de sets es alta. Además, podría elevar los requisitos de hardware para soportar múltiples imágenes sin ralentizaciones.
 
 ---
-
-Este análisis detalla cómo los concerns del cliente impactan diferentes partes de la arquitectura, las decisiones necesarias para abordar cada preocupación y los riesgos asociados con estos cambios.

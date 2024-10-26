@@ -26,9 +26,3 @@ Estos concerns impactan directamente en atributos de calidad como **usabilidad**
    - **Explicación y Decisiones de Arquitectura**: El cliente está preocupado por la capacidad limitada de comparación de imágenes y solicita la posibilidad de cargar sets de imágenes en paneles independientes para comparar vistas como sagital y axial. Este concern impacta la **flexibilidad** y **eficiencia** del sistema, ya que permite a los usuarios adaptar la interfaz a sus necesidades de análisis comparativo.
    - **Análisis del Diseño Actual**: Si el diseño actual permite solo una visualización limitada, se requerirán mejoras que permitan múltiples paneles, cada uno cargando su set de imágenes. Esto implica decisiones arquitectónicas para gestionar de forma independiente cada set y optimizar el uso de memoria.
    - **Trade-offs y Riesgos**: Incluir paneles adicionales podría afectar el rendimiento, especialmente si la cantidad de sets es alta. Además, podría elevar los requisitos de hardware para soportar múltiples imágenes sin ralentizaciones.
-
----
-
-## Conclusión
-
-Cada uno de estos concerns y sus respectivas soluciones implica un balance entre usabilidad, rendimiento y complejidad arquitectónica, como destaca ATAM. Los trade-offs necesarios para mejorar la experiencia del usuario en términos de flexibilidad y facilidad de uso deben sopesarse con los riesgos potenciales en rendimiento y seguridad, asegurando una experiencia óptima en el visualizador DICOM sin comprometer la estabilidad del sistema.

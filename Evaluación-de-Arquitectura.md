@@ -1,8 +1,4 @@
-# Hito: Análisis de Concerns en el Visualizador DICOM
-
-## Identificación de 3 Concerns Importantes del Cliente
-
-Para abordar los principales concerns de nuestro cliente en el contexto de un visualizador DICOM, se identifican los siguientes puntos clave:
+Para abordar los principales concerns de nuestro cliente, se identifican los siguientes puntos clave:
 
 1. **Compatibilidad con el Nombre de Archivo en DICOM**
 2. **Visualización y Transparencia de la Cabecera DICOM**

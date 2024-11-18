@@ -15,6 +15,7 @@ Escala
 -xl
 -xxl
 
+### REVISION 
 
 ### HU007
 De acuerdo con lo que habíamos estimado anteriormente, la implementación de esta historia representó un trabajo no muy extenso, aunque presentó algunos fallos. Por esta razón, le asignamos una dificultad intermedia, lo cual coincide con la dificultad que habíamos estimado anteriormente: no fue un proceso largo, pero sí requirió tiempo adicional para corregir pequeños detalles.

@@ -14,3 +14,16 @@ Escala
 -l
 -xl
 -xxl
+
+
+### HU007
+De acuerdo con lo que habíamos estimado anteriormente, la implementación de esta historia representó un trabajo no muy extenso, aunque presentó algunos fallos. Por esta razón, le asignamos una dificultad intermedia, lo cual coincide con la dificultad que habíamos estimado anteriormente: no fue un proceso largo, pero sí requirió tiempo adicional para corregir pequeños detalles.
+
+### HU008
+Tal como habíamos presupuestado, la dificultad de esta historia de usuario fue la más alta. Sin embargo, no resultó insuperable, ya que contamos con mucha documentación que nos sirvió de guía. Los mayores desafíos provinieron de algunos bugs y errores menores que surgieron al adaptarlo a nuestro caso particular, resultando en una estimación más baja de lo que habíamos hecho en el *planning poker* anterior.
+
+### HU009
+Tal como lo estimado en el *planning poker* anterior, la implementación de esta historia de usuario no presentó mayores dificultades. Básicamente, consistió en buscar y adaptar el código necesario para una situación muy estándar, lo que facilitó su desarrollo, resultando en la misma valoración que habíamos estimado anteriormente.
+
+### HU010
+El presupuesto estimado para esta historia de usuario no cambió en absoluto. Tal como anticipamos, fue la más sencilla de implementar, ya que solo implicó agregar un botón y programarlo para que permitiera volver a un estado anterior.

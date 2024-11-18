@@ -28,3 +28,10 @@ Tal como lo estimado en el *planning poker* anterior, la implementación de esta
 
 ### HU010
 El presupuesto estimado para esta historia de usuario no cambió en absoluto. Tal como anticipamos, fue la más sencilla de implementar, ya que solo implicó agregar un botón y programarlo para que permitiera volver a un estado anterior.
+
+### CONCLUSIÓN
+
+Nuestra estimación fue mayormente correcta, aunque sobrevaloramos la dificultad en algunas historias de usuario. Por ejemplo, el buscador, que pensamos sería más difícil de implementar, resultó no ser tan complejo debido a la abundante documentación disponible y el uso de herramientas de IA. Sin embargo, sí presentó cierta dificultad en la corrección de pequeños errores. Por esta razón, aunque fue más fácil de lo esperado, decidimos no modificar su calificación inicial.
+
+En contraste, la implementación del filtro terminó siendo más sencilla de lo anticipado, lo que sí justificó un cambio en su calificación. 
+En resumen, el único cambio de valoración fue el filtro, que resultó ser más fácil de lo presupuestado. Tal como previmos, el mayor costo en la implementación de las historias de usuario fue el tiempo invertido en ellas, más que la dificultad intrínseca del trabajo.

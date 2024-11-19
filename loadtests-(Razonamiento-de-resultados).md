@@ -13,14 +13,14 @@ Plan de pruebas (2 adicionales):
 
 Visualización de Imágenes DICOM
 
--Endpoint: /viewer
--Método: GET
--Simula usuarios solicitando ver imágenes previamente cargadas.
--Criterio: Tiempo promedio de respuesta < 1 segundo.
+- Endpoint: /viewer
+- Método: GET
+- Simula usuarios solicitando ver imágenes previamente cargadas.
+- Criterio: Tiempo promedio de respuesta < 1 segundo.
 
 Logeo de múltiples usuarios
 
--Endpoint: /login
--Método: POST
--Simula el logeo simultáneo de múltiples usuarios.
--Criterio: Tiempo promedio de respuesta < 1 segundo.
+- Endpoint: /login
+- Método: POST
+- Simula el logeo simultáneo de múltiples usuarios.
+- Criterio: Tiempo promedio de respuesta < 1 segundo.

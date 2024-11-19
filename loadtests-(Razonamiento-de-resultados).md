@@ -8,3 +8,19 @@ Respecto a situaciones específicas del gráfico:
 - El pico al final puede estar relacionado con el cierre de la prueba o con un incremento temporal en las solicitudes.
 
 En cuanto al rendimiento general, a lo largo del tiempo, los tiempos de respuesta son muy consistentes y bajos, lo que indica que no hay signos de sobrecarga o latencia significativa.
+
+Plan de pruebas (2 adicionales):
+
+Visualización de Imágenes DICOM
+
+-Endpoint: /viewer
+-Método: GET
+-Simula usuarios solicitando ver imágenes previamente cargadas.
+-Criterio: Tiempo promedio de respuesta < 1 segundo.
+
+Logeo de múltiples usuarios
+
+-Endpoint: /login
+-Método: POST
+-Simula el logeo simultáneo de múltiples usuarios.
+-Criterio: Tiempo promedio de respuesta < 1 segundo.
